@@ -41,7 +41,7 @@ A portfolio and collection of HTML, CSS, JavaScript, Python, and Django projects
 ## Skills
 
 - **Languages:** Python, JavaScript, SQL, HTML, CSS
-- **Frameworks and libraries:** Django, React, Tkinter
+- **Frameworks and libraries:** Django, React
 - **Development tools:** Git, GitHub, MySQL
 - **Areas:** Desktop applications, REST API integration, browser interfaces, database-backed systems
 
