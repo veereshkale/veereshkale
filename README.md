@@ -29,6 +29,15 @@ A portfolio and collection of HTML, CSS, JavaScript, Python, and Django projects
 
 [Repository](https://github.com/veereshkale/websitesofvk)
 
+### Other standalone projects
+
+| Project | Technologies | Source |
+|---|---|---|
+| Rock Paper Scissors | HTML, CSS, JavaScript | [Repository](https://github.com/veereshkale/stone-paper-scissors) |
+| Tic-Tac-Toe | HTML, CSS, JavaScript | [Repository](https://github.com/veereshkale/javascript-projects) |
+| FaceCam | Python, OpenCV | [Repository](https://github.com/veereshkale/facecam) |
+| Webcam Image Detector | Python, OpenCV | [Repository](https://github.com/veereshkale/webcam-project) |
+
 ## Skills
 
 - **Languages:** Python, JavaScript, SQL, HTML, CSS
