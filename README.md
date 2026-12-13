@@ -1,39 +1,44 @@
 # Veeresh Kale
 
-Software developer interested in Python applications, SQL, and responsive web development.
+ECE undergraduate and aspiring software developer building practical applications with Python, JavaScript, SQL, HTML, and CSS. Open to Software Developer Internships.
+
+## Education
+
+- **ECE Undergraduate**
+- Focus areas: programming, databases, web development, and practical software projects
+
+## Featured projects
+
+### Personal Expense Tracker
+A Python and Tkinter desktop application for expense CRUD, validation, filtering, summaries, sorting, and JSON data persistence.
+
+[Repository](https://github.com/veereshkale/Personal-Expense-Tracker)
+
+### Student Management System
+A MySQL project demonstrating relational schema design, joins, aggregates, filtering, foreign keys, and window functions.
+
+[Repository](https://github.com/veereshkale/Student-Management-System)
+
+### Weather App
+A responsive browser application for city-based weather search using the Open-Meteo geocoding and forecast APIs.
+
+[Repository](https://github.com/veereshkale/Weather-app) · [Live demo](https://veereshkale.github.io/Weather-app/)
+
+### Websites of VK
+A portfolio and collection of HTML, CSS, JavaScript, Python, and Django projects.
+
+[Repository](https://github.com/veereshkale/websitesofvk)
 
 ## Skills
 
 - **Languages:** Python, JavaScript, SQL, HTML, CSS
 - **Frameworks and libraries:** Django, React, Tkinter
-- **Tools:** Git, GitHub, MySQL
-- **Interests:** Desktop applications, REST APIs, browser-based projects, database-backed systems
+- **Development tools:** Git, GitHub, MySQL
+- **Areas:** Desktop applications, REST API integration, browser interfaces, database-backed systems
 
-## Featured projects
-
-### Personal Expense Tracker
-A modular Tkinter application for recording, updating, searching, filtering, and summarizing personal expenses with JSON persistence.
-
-[Repository](https://github.com/veereshkale/Personal-Expense-Tracker)
-
-### Student Management System
-A MySQL project covering database design, foreign keys, joins, aggregates, window functions, and student reporting.
-
-[Repository](https://github.com/veereshkale/Student-Management-System)
-
-### Weather App
-A responsive weather search application using Open-Meteo geocoding and forecast APIs.
-
-[Repository](https://github.com/veereshkale/Weather-app) · [Live demo](https://veereshkale.github.io/Weather-app/)
-
-### Websites by VK
-A collection of HTML, CSS, JavaScript, Python, and Django practice projects.
-
-[Repository](https://github.com/veereshkale/websitesofvk)
-
-## Contact
+## Links
 
 - [GitHub](https://github.com/veereshkale)
 - [LinkedIn](https://www.linkedin.com/in/veeresh-kale/)
-- Portfolio: link to be added after public deployment is verified
-- Resume: not added until a public resume PDF is provided
+- Portfolio: pending public deployment verification
+- Resume: pending a public PDF from the user
