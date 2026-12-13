@@ -34,5 +34,6 @@ A collection of HTML, CSS, JavaScript, Python, and Django practice projects.
 ## Contact
 
 - [GitHub](https://github.com/veereshkale)
-- LinkedIn: link to be added
-- Portfolio: link to be added
+- [LinkedIn](https://www.linkedin.com/in/veeresh-kale/)
+- Portfolio: link to be added after public deployment is verified
+- Resume: not added until a public resume PDF is provided
